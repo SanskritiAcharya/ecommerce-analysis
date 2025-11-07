@@ -1,0 +1,48 @@
+
+================================================================================
+EXECUTIVE SUMMARY: KEY FINDINGS
+================================================================================
+
+1. 🌍 GEOGRAPHIC CONCENTRATION
+   → United Kingdom dominates with 81.5% of total revenue (£7,062,738.35)
+   → RECOMMENDATION: Diversify market presence; invest in growth markets
+
+2. ⏰ OPTIMAL SELLING TIMES
+   → Best day for sales: Thursday
+   → Peak selling hour: 12:00
+   → RECOMMENDATION: Schedule promotions during peak hours; optimize staffing
+
+3. 👥 CUSTOMER LOYALTY
+   → Repeat customer rate: 65.6% (2,844 out of 4,337)
+   → RECOMMENDATION: Implement loyalty programs to increase retention
+
+4. 💎 CUSTOMER SEGMENTATION INSIGHTS
+   → Champions: 1,267 customers (29.2%) 
+     generate £6,675,572.31 (77.0% of revenue)
+   → At Risk: 484 customers need re-engagement campaigns
+   → Lost Customers: 808 customers require win-back strategies
+   → RECOMMENDATION: VIP program for Champions; targeted campaigns for At Risk customers
+
+5. 📊 REVENUE TRENDS
+   → Daily growth rate: £74.76 per day
+   → Average order value: £467.66
+   → RECOMMENDATION: Focus on increasing AOV through cross-selling and upselling
+
+6. 🎯 PRODUCT INSIGHTS
+   → Top product accounts for significant revenue concentration
+   → RECOMMENDATION: Expand product mix to reduce dependency on top performers
+
+7. ⚠️ CUSTOMER HEALTH METRICS
+   → Champions average 20 days since last purchase
+   → At Risk customers average 135 days since last purchase
+   → RECOMMENDATION: Automated alerts when customers approach at-risk threshold
+
+================================================================================
+PRIORITY ACTIONS:
+================================================================================
+1. Launch win-back campaign for 808 lost customers
+2. Create VIP program for 1,267 Champion customers
+3. Implement re-engagement emails for 484 at-risk customers
+4. Optimize inventory for peak hours (12:00)
+5. Develop market expansion strategy beyond United Kingdom
+================================================================================
